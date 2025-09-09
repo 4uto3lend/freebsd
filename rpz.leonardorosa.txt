@@ -1,21 +1,122 @@
-$TTL 300
-@ SOA localhost. root.localhost. 2502241300 43200 3600 86400 300 NS localhost.
+$TTL 600
+@ SOA localhost. root.localhost. 2509091000 43200 3600 86400 300 NS localhost.
 ;
-; googleadservices.com CNAME rpz-passthru.
-; doubleclick.net CNAME rpz-passthru.
-; analytics.google.com CNAME rpz-passthru.
-; adcolony.com CNAME rpz-passthru.
-; supersonicads.com CNAME rpz-passthru.
-; applovin.com CNAME rpz-passthru.
-; unity3d.com CNAME rpz-passthru.
-; tapjoyads.com CNAME rpz-passthru.
-; adcolony.xyz CNAME rpz-passthru.
-; adrta.com CNAME rpz-passthru.
-; tapjoy.com CNAME rpz-passthru.
-; admarvel.com CNAME rpz-passthru.
-; adsmoloco.com CNAME rpz-passthru.
-; vungle.com CNAME rpz-passthru.
-; adtilt.com CNAME rpz-passthru.
-; anzu.io CNAME rpz-passthru.
+; Legitimate referral
+;
+*.amazon-adsystem.com CNAME rpz-passthru.
+*.cloudfront.net CNAME rpz-passthru.
+ad.doubleclick.net CNAME rpz-passthru.
+adobetarget.data.adobedc.net CNAME rpz-passthru.
+adobetarget.data.adobedc.net CNAME rpz-passthru.
+adservice.google.* CNAME rpz-passthru.
+amplitude.com CNAME rpz-passthru.
+analytics.twitter.com CNAME rpz-passthru.
+app.adjust.com CNAME rpz-passthru.
+app.appsflyer.com CNAME rpz-passthru.
+app.link CNAME rpz-passthru.
+assoc-redirect.amazon.com CNAME rpz-passthru.
+autolinkmaker.itunes.apple.com CNAME rpz-passthru.
+awstrack.me CNAME rpz-passthru.
+c.apple.com  CNAME rpz-passthru.
+c.msn.com CNAME rpz-passthru.
+c.office.com CNAME rpz-passthru.
+campaign.adobe.com
+campaign.aliexpress.com CNAME rpz-passthru.
+cdn.adsdefender.com CNAME rpz-passthru.
+cdn.braze.eu CNAME rpz-passthru.
+click.aliexpress.com CNAME rpz-passthru.
+click.discord.com CNAME rpz-passthru.
+click.em.blizzard.com CNAME rpz-passthru.
+click.em.samsclub.com CNAME rpz-passthru.
+click.email.sonos.com CNAME rpz-passthru.
+click.instantink.hpsmart.com CNAME rpz-passthru.
+click.justwatch.com CNAME rpz-passthru.
+click.member.americanexpress.com CNAME rpz-passthru.
+click.microsoft*.com CNAME rpz-passthru.
+click.redditmail.com CNAME rpz-passthru.
+click.zoom.us CNAME rpz-passthru.
+customlinks.appsflyer.com CNAME rpz-passthru.
+disneyplus.bn5x.net CNAME rpz-passthru.
+email-*.adguard.com CNAME rpz-passthru.
+email-*.adtidy.net CNAME rpz-passthru.
+email-*.adtidy.org CNAME rpz-passthru.
+email.docker.com CNAME rpz-passthru.
+email.microsoft*.com CNAME rpz-passthru.
+email.office.com CNAME rpz-passthru.
+email.uber.com CNAME rpz-passthru.
+engage.canva.com CNAME rpz-passthru.
+engage.windows.com CNAME rpz-passthru.
+engage.xbox.com CNAME rpz-passthru.
+engagements.appsflyer.com CNAME rpz-passthru.
+geo.itunes.apple.com CNAME rpz-passthru.
+go.admost.com CNAME rpz-passthru.
+go.blokada.org CNAME rpz-passthru.
+go.microsoft.com CNAME rpz-passthru.
+go.nextiva.com CNAME rpz-passthru.
+go.nordlocker.net CNAME rpz-passthru.
+go.nordvpn.net CNAME rpz-passthru.
+l.facebook.com CNAME rpz-passthru.
+leadfoxcloud.com CNAME rpz-passthru.
+link.*.paramountplus.com CNAME rpz-passthru.
+link.epicgames.com CNAME rpz-passthru.
+link.springer.com CNAME rpz-passthru.
+link.swa.info CNAME rpz-passthru.
+link.sylikes.com CNAME rpz-passthru.
+link.wizzair.com CNAME rpz-passthru.
+links.email.crunchbase.com CNAME rpz-passthru.
+links.iterable.com CNAME rpz-passthru.
+links.mkt*.net CNAME rpz-passthru.
+links*.afterpay.com CNAME rpz-passthru.
+linksmail.geosolinc.com CNAME rpz-passthru.
+list-manage.com CNAME rpz-passthru.
+list-unsubscribe.eservice.emarsys.net CNAME rpz-passthru.
+mail.onedrive.com CNAME rpz-passthru.
+mention-me.com CNAME rpz-passthru.
+mg.mail.notion.so CNAME rpz-passthru.
+newsletter2go.com CNAME rpz-passthru.
+onelink.me CNAME rpz-passthru.
+online.digital-advisor.com CNAME rpz-passthru.
+open.spotify.com CNAME rpz-passthru.
+pulse.clickguard.com CNAME rpz-passthru.
+r.audible.de CNAME rpz-passthru.
+r.srvtrck.com CNAME rpz-passthru.
+rads.stackoverflow.com CNAME rpz-passthru.
+rdr.wargaming.net CNAME rpz-passthru.
+redirect.*.aws.a2z.com CNAME rpz-passthru.
+redirect.appmetrica.yandex.* CNAME rpz-passthru.
+redirect.at CNAME rpz-passthru.
+referrals.brave.com CNAME rpz-passthru.
+referrals.bravesoftware.com CNAME rpz-passthru.
+referrer.disqus.com CNAME rpz-passthru.
+track.adtraction.com CNAME rpz-passthru.
+track.canva.com CNAME rpz-passthru.
+trk.ecomm.lenovo.com CNAME rpz-passthru.
+www.googleadservices.com CNAME rpz-passthru.
+;
+;
+; BLOCK
+;
+; Google Prefetch
+dns-tunnel-check.googlezip.net CNAME .
+; safebrowsing.googleapis.com CNAME .
+sb-ssl.google.com CNAME .
+;
+;
+; Garbage BR
 roteador.multilaser.com CNAME .
 *.roteador.multilaser.com CNAME .
+;
+; Game Ads
+adcolony.com CNAME .
+supersonicads.com CNAME .
+applovin.com CNAME .
+unity3d.com CNAME .
+tapjoyads.com CNAME .
+adcolony.xyz CNAME .
+adrta.com CNAME .
+tapjoy.com CNAME .
+admarvel.com CNAME .
+adsmoloco.com CNAME .
+vungle.com CNAME .
+adtilt.com CNAME .
+anzu.io CNAME .
